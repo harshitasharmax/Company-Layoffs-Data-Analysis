@@ -3,7 +3,7 @@ SQL Project – Layoffs 2022 (EDA)
 This project performs Exploratory Data Analysis (EDA) on the Layoffs 2022 dataset from Kaggle.
 The goal is to uncover insights into global layoffs by analyzing patterns, trends, and outliers using SQL.
 
-🔍 Approach
+Approach:
 
 Data Exploration – Inspect dataset structure and basic statistics.
 
